@@ -1,0 +1,8 @@
+*.ovpn
+.env
+*.pem
+*.key
+id_ed25519*
+*.pcap
+*.pcapng
+__pycache__/

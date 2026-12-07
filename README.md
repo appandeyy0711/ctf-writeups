@@ -1,2 +1,9 @@
-# ctf-writeups
-My cybersecurity learning journey: CTF write-ups, lab notes and security tools. Web, crypto, reverse engineering, OSINT and Linux.
+# CTF Write-ups
+
+My notes and solutions from CTFs and cybersecurity labs.
+
+Platforms: CyLab, TryHackMe, PortSwigger Web Security Academy, picoCTF.
+Categories: web, crypto, reverse engineering, OSINT, forensics.
+
+## Write-ups
+(Added as I solve challenges.)
